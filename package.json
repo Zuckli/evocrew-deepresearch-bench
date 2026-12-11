@@ -1,0 +1,43 @@
+{
+  "name": "evocrew-deepresearch-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "tsx packages/db/src/cli.ts",
+    "dev:harness": "tsx apps/harness/src/main.ts",
+    "dev:api": "tsx apps/api/src/main.ts",
+    "dev:worker": "tsx apps/worker/src/main.ts",
+    "bench:drb": "tsx scripts/bench/drb-zh.ts",
+    "team:import": "tsx scripts/import-evolved-team.ts"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.4.0",
+    "fastify": "^5.6.0",
+    "pg": "^8.16.0",
+    "tsx": "^4.20.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "typescript": "^5.9.0"
+  },
+  "overrides": {
+    "@earendil-works/pi-coding-agent": {
+      "undici": "8.12.2",
+      "minimatch": "11.0.1"
+    },
+    "openai": {
+      "undici": "8.12.2"
+    }
+  }
+}
