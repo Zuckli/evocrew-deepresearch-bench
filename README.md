@@ -1,10 +1,29 @@
 # EvoCrew on DeepResearch Bench
 
-Reproducibility package for **EvoCrew** (`EvoCrew-deepseek-v4.1-flash-1017`) on [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench).
+<p>
+  <a href="https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Leaderboard-Verified%20%233%20(GPT--5.5)-F59E0B.svg" alt="HuggingFace Official Leaderboard Verified Rank #3" /></a>
+  <a href="https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard"><img src="https://img.shields.io/badge/DeepResearch%20Bench-56.32%20%233%20%7C%20%231%20Open--Source-6366F1.svg" alt="DeepResearch Bench 56.32 Rank #3 (#1 Open-Source)" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-4F46E5.svg" alt="MIT License" /></a>
+</p>
+
+Reproducibility package for **EvoCrew** (`EvoCrew-deepseek-v4.1-flash-1017`, displayed as `EvoCrew (deepseek-v4.1-flash)`) on [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench).
 
 > **Main Project**: [**EvoCrew**](https://github.com/Zuckli/evocrew) — *Tasks end. Teams stay.*
 >
+> **Official Leaderboard Status**: **Verified & Live** on the [HuggingFace DeepResearch Bench GPT-5.5 Leaderboard](https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard) (commit [`1dbf7eb`](https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard/commit/1dbf7eb)) at **Rank #3 Overall 🥉 & #1 Open-Source (MIT)**.
+>
 > This repository is **strictly a focused experiment & reproducibility harness** for evaluating EvoCrew in the Deep Research scenario. EvoCrew itself is a general-purpose, long-lived, self-evolving multi-agent team harness designed for far broader domains beyond Deep Research (software engineering, data analysis, operations, enterprise workflows, and human-in-the-loop team collaboration).
+
+---
+
+## Official Verified Leaderboard Result (GPT-5.5 RACE · All-100)
+
+| Entry | Rank | License | Overall ↑ | Comprehensiveness | Insight | Instruction Following | Readability |
+| --- | :---: | :---: | ---: | ---: | ---: | ---: | ---: |
+| **`EvoCrew (deepseek-v4.1-flash)`** | **#3 🥉 (#1 Open-Source)** | **MIT** | **56.32** | **56.61** | **57.99 (#2)** | **56.01** | **51.89** |
+
+- **Official Leaderboard**: [`muset-ai/DeepResearch-Bench-Leaderboard`](https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard) (`data_gpt55/leaderboard.csv`, verified merge commit [`1dbf7eb`](https://huggingface.co/spaces/muset-ai/DeepResearch-Bench-Leaderboard/commit/1dbf7eb))
+- **Pre-Submission Local Self-Eval**: `56.37%` (`56.62` Comp / `58.05` Insight / `56.06` Inst / `52.00` Read; `100/100` beating expert references >50%), within `0.05` points of official maintainer re-verification.
 
 ---
 
